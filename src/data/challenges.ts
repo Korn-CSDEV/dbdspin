@@ -1,0 +1,141 @@
+import { StreamerChallenge, ThemedPreset } from '@/types/dbd';
+
+export const STREAMER_CHALLENGES: StreamerChallenge[] = [
+  {
+    id: 'c-no-pallets',
+    title: 'Entity’s Disdain: No Pallet Breaking',
+    ruleText: 'You may NOT kick, smash, or break any dropped pallet or breakable wall for the entire trial. You must mindgame or vault around them.',
+    difficultyLevel: 'Nightmare',
+    category: 'Restriction',
+  },
+  {
+    id: 'c-m1-only',
+    title: 'Purist Killer: Pure M1 Only',
+    ruleText: 'Do NOT use your Killer Power (no blinks, no rushes, no hatchets, no stealth activation). You must down all 4 Survivors using basic M1 attacks only.',
+    difficultyLevel: 'Grueling',
+    category: 'Restriction',
+  },
+  {
+    id: 'c-basement-only',
+    title: 'The Abyss: Basement Hooks Only',
+    ruleText: 'You are ONLY allowed to hook Survivors in the Basement. Hooking on any surface hook immediately fails the challenge.',
+    difficultyLevel: 'Nightmare',
+    category: 'Objective',
+  },
+  {
+    id: 'c-no-gen-kick',
+    title: 'Hands Off: Zero Generator Kicking',
+    ruleText: 'You are forbidden from damaging any generator manually. You must rely solely on chase lethality and passive hook regression.',
+    difficultyLevel: 'Merciful',
+    category: 'Restriction',
+  },
+  {
+    id: 'c-reverse-hook',
+    title: 'Fair Play: Strict Rotation Hooking',
+    ruleText: 'You cannot hook the same Survivor twice in a row until you have hooked at least 2 other distinct Survivors (Anti-Tunneling Protocol).',
+    difficultyLevel: 'Grueling',
+    category: 'Playstyle',
+  },
+  {
+    id: 'c-blind-faith',
+    title: 'Sensory Deprivation: HUD Off / Audio Only',
+    ruleText: 'Turn off your in-game monitor gamma / cover your mini-status HUD. Rely solely on 3D positional audio and breathing sounds.',
+    difficultyLevel: 'Impossible',
+    category: 'Meme',
+  },
+  {
+    id: 'c-slug-race',
+    title: 'Entity’s Patience: Zero Instant Pickups',
+    ruleText: 'After downing any Survivor, you must count out loud to 10 seconds before picking them up, giving the survivors max recovery window.',
+    difficultyLevel: 'Grueling',
+    category: 'Playstyle',
+  },
+  {
+    id: 'c-morbid-curiosity',
+    title: 'Collector: Obsession Must Die Last',
+    ruleText: 'The Obsession must remain alive until all other 3 Survivors have been sacrificed or killed. Down them only if they block your hook path.',
+    difficultyLevel: 'Nightmare',
+    category: 'Objective',
+  },
+];
+
+export const THEMED_PRESETS: ThemedPreset[] = [
+  {
+    id: 'preset-hex-master',
+    title: 'Hex: Total Domination',
+    description: 'A pure 4-Hex gamble that spirals out of control if Survivors fail to find your totems early.',
+    lore: 'Ancient ritual totems hum with Entity blood. Cleanse one, and unleash ruin.',
+    icon: 'Flame',
+    recommendedPerks: [
+      'p-devour-hope',
+      'p-undying',
+      'p-pentimento',
+      'p-haunted-ground',
+    ],
+  },
+  {
+    id: 'preset-silent-terror',
+    title: 'Silent Jumpscare Nightmare',
+    description: 'Zero terror radius, undetectable ambushes, and immediate jumpscare grabs off generators.',
+    lore: 'In the quiet shadows of the fog, no heartbeat warns of incoming doom.',
+    icon: 'EyeOff',
+    recommendedPerks: [
+      'p-lethal',
+      'p-nowhere-to-hide',
+      'p-nurses-calling',
+      'p-weave',
+    ],
+  },
+  {
+    id: 'preset-speed-demon',
+    title: 'Vault Shredder & Speed Demon',
+    description: 'Completely eliminate loops with instant vaulting, pallet destruction, and unstoppable chase speed.',
+    lore: 'Obstacles exist only to be shattered under your relentless sprint.',
+    icon: 'Zap',
+    recommendedPerks: [
+      'p-bamboozle',
+      'p-superior-anatomy',
+      'p-enduring',
+      'p-spirit-fury',
+    ],
+  },
+  {
+    id: 'preset-impossible-checks',
+    title: 'The Anti-Gen Lockdown',
+    description: 'Devastating generator stall combining passive blocks, massive regression explosions, and instant hook rewards.',
+    lore: 'The Entity clutches every motor, denying Survivors any hope of progress.',
+    icon: 'ShieldAlert',
+    recommendedPerks: [
+      'p-corrupt',
+      'p-pain-res',
+      'p-deadlock',
+      'p-grim-embrace',
+    ],
+  },
+  {
+    id: 'preset-endgame-collapse',
+    title: 'The 5-Gen Blood Warden Trap',
+    description: 'Let them pop all 5 generators, then lock the exit gates forever with NOED and Blood Warden.',
+    lore: 'The trial truly begins when the exit gates illuminate.',
+    icon: 'Skull',
+    recommendedPerks: [
+      'p-no-way-out',
+      'p-blood-warden',
+      'p-noed',
+      'p-terminus',
+    ],
+  },
+  {
+    id: 'preset-wallhack-tracker',
+    title: 'Omniscient Aura Stalker',
+    description: 'Survivors cannot hide. Permanent cross-map aura visibility through walls, lockers, and healing zones.',
+    lore: 'No mist can obscure you from the all-seeing eye of the Fog.',
+    icon: 'Radar',
+    recommendedPerks: [
+      'p-lethal',
+      'p-bbq',
+      'p-nowhere-to-hide',
+      'p-im-all-ears',
+    ],
+  },
+];
